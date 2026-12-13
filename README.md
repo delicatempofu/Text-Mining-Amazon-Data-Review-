@@ -1,6 +1,6 @@
 # Sentiment and Themes in Amazon Fashion Reviews
 
-Text mining and machine learning on Amazon Fashion product reviews, built as the final project for **INFO 585** at Montclair State University (M.S. Information Management & Business Analytics, Fall 2026).
+Text mining and machine learning on Amazon Fashion product reviews.
 
 ## Research question
 
@@ -92,6 +92,5 @@ Both K-Means and LDA point to the same handful of recurring themes:
 3. If imports fail, run `pip install pandas numpy scikit-learn matplotlib`.
 4. Run all cells. The full pipeline reads the compressed file and writes every output to `fashion_results/`. It may take several minutes.
 
-## Team
 
-INFO 585 group project by Delicate Mpofu, Suchitha, Maureen and Sara.
+
